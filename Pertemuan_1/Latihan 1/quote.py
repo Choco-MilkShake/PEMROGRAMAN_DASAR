@@ -1,0 +1,1 @@
+print('Kata Albert Einstein : "imagination is more important than knowledge"')

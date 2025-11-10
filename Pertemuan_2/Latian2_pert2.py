@@ -1,0 +1,5 @@
+angka = float(input("Masukkan angka desimal : "))
+normal = int(angka)
+awal = int((angka - normal) * 1000)
+hasil = awal + ((normal) / 1000)
+print(hasil)

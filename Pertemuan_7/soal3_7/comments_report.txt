@@ -1,0 +1,4 @@
+Total comments: 4
+Filtered comments : 3
+Count of "bagus": 2
+Count of "mantap": 1
